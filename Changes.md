@@ -8,3 +8,5 @@ The following changes have been made in this fork:
     * List command always enabled
 * An API has been restored allowing for manipulation of tab ordering
 * (`disable-water-sources` branch) Support for an option to disable infinite water source creation, dependent on a [SportPaper patch](https://github.com/StratusNetwork/SportPaper/commit/04c34e36607789e9d8c63497d84d236a00e8a592)
+* Improved 1.7 respawning has been added, using wither skulls
+* The local `/stats` command has a config option to enable or disable it
